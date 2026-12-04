@@ -13,7 +13,7 @@
   "dependencies": {
     "@bochilteam/scraper": "^4.2.4",
     "@vitalets/google-translate-api": "^9.2.0",
-    "@whiskeysockets/baileys": "7.0.0-rc.10",
+    "@whiskeysockets/baileys": "7.0.0-rc10",
     "axios": "^1.7.9",
     "fluent-ffmpeg": "^2.1.2",
     "node-telegram-bot-api": "^0.66.0",
